@@ -1,0 +1,6 @@
+{
+  "name": "Monitor de Tratamientos",
+  "description": "Monitor digital de advertencia a tratamientos crónicos que notifica a los pacientes sus dosis diarias y genera reportes médicos automáticos con IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
