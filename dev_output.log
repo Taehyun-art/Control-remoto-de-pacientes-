@@ -1,0 +1,13 @@
+
+> control-pacientes-web@1.0.0 dev
+> vite
+
+
+  VITE v5.4.21  ready in 377 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+12:05:51 AM [vite] hmr update /src/components/Treatments.jsx
+12:05:51 AM [vite] hmr update /src/components/Treatments.jsx
+12:07:49 AM [vite] hmr update /src/components/DailyChecklist.jsx
+12:10:58 AM [vite] page reload build/reports/configuration-cache/4tsesu4vo53wvv3ttn3f38t3e/d76ogabo88is17rwysw3deo19/configuration-cache-report.html
